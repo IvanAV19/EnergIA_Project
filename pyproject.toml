@@ -5,5 +5,9 @@ description = "Dependencias proyecto EnergIA"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+    "dotenv>=0.9.9",
     "ipykernel>=7.2.0",
+    "kaggle>=1.7.4",
+    "pandas>=3.0.3",
+    "pyspark>=3.5.0",
 ]
