@@ -14,5 +14,6 @@ dependencies = [
     "seaborn>=0.13.2",
     "setuptools>=82.0.1",
     "sweetviz>=2.3.3",
+    "wbgapi>=1.0.14",
     "ydata-profiling>=4.18.4",
 ]
