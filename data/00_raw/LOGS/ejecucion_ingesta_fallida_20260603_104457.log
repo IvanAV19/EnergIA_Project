@@ -1,5 +1,0 @@
-2026-06-03 10:44:56,961 - INFO - === INICIANDO FASE DE INGESTA (KAGGLE) ===
-2026-06-03 10:44:56,965 - INFO - Credenciales detectadas en el entorno local de forma segura.
-2026-06-03 10:44:56,968 - INFO - Directorio de ingesta verificado/creado en: ../../data/00_bronze/00_raw
-2026-06-03 10:44:56,970 - INFO - Autenticando con la API de Kaggle...
-2026-06-03 10:44:57,251 - ERROR - [ERROR CRÍTICO CONTROLADO CAPA BRONZE] Hubo un problema con la ingesta de Kaggle: name 'exit' is not defined

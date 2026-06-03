@@ -1,0 +1,2 @@
+2026-06-03 11:48:30,630 - INFO - === INICIANDO FASE DE INGESTA (KAGGLE) ===
+2026-06-03 11:48:30,632 - ERROR - [ERROR CRÍTICO CONTROLADO CAPA BRONZE] Hubo un problema con la ingesta de Kaggle: Faltan las credenciales de Kaggle en el archivo .env (KAGGLE_USERNAME y KAGGLE_API_TOKEN).
