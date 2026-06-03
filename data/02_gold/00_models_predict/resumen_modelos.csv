@@ -1,0 +1,3 @@
+Modelo,Tipo,Target,Metrica,Mejor algoritmo,Uso
+A - Demanda TWh,Regresion,electricity_demand(t+1),R2 = 0.886,XGBoost,Prevision de Demanda
+B - Clasificacion 50%,Clasificacion,>= 50% renovable,F1 = 0.843,Red Neuronal,Identificar paises en riesgo
