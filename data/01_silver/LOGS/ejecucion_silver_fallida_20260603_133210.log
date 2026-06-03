@@ -1,0 +1,9 @@
+2026-06-03 13:32:09,172 - INFO - Sistema de logs activado. Cualquier fallo de aquí en adelante volcará la memoria a disco.
+2026-06-03 13:32:09,603 - INFO - Shape: 7,636 filas x 33 columnas
+2026-06-03 13:32:09,957 - INFO - Duplicados en (country, year): 0
+2026-06-03 13:32:09,964 - INFO - Se han borrado 0 registros
+2026-06-03 13:32:10,237 - ERROR - [ERROR CRÍTICO CAPA SILVER] La ejecución ha fallado: [UNRESOLVED_COLUMN.WITH_SUGGESTION] A column, variable, or function parameter with name `columna_falsa_para_romper_spark` cannot be resolved. Did you mean one of the following? [`coal_share_elec`, `energy_per_capita`, `fossil_share_energy`, `gas_share_elec`, `low_carbon_share_elec`]. SQLSTATE: 42703;
+'Project [country#17181, year#17182, iso_code#17183, population#17184, gdp#17185, electricity_generation#17187, electricity_demand#17188, renewables_share_elec#17190, fossil_share_elec#17192, 'columna_falsa_para_romper_spark, solar_share_elec#17204, wind_share_elec#17205, hydro_share_elec#17206, solar_electricity#17195, wind_electricity#17196, hydro_electricity#17197, other_renewable_electricity#17203]
++- Deduplicate [country#17181, year#17182]
+   +- Relation [country#17181,year#17182,iso_code#17183,population#17184,gdp#17185,primary_energy_consumption#17186,electricity_generation#17187,electricity_demand#17188,renewables_share_energy#17189,renewables_share_elec#17190,fossil_share_energy#17191,fossil_share_elec#17192,low_carbon_share_energy#17193,low_carbon_share_elec#17194,solar_electricity#17195,wind_electricity#17196,hydro_electricity#17197,nuclear_electricity#17198,coal_electricity#17199,gas_electricity#17200,oil_electricity#17201,biofuel_electricity#17202,other_renewable_electricity#17203,solar_share_elec#17204,wind_share_elec#17205,... 8 more fields] csv
+

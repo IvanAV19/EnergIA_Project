@@ -1,0 +1,2 @@
+2026-06-03 13:30:20,663 - INFO - Sistema de logs activado. Cualquier fallo de aquí en adelante volcará la memoria a disco.
+2026-06-03 13:30:20,782 - ERROR - [ERROR CRÍTICO CAPA SILVER] La ejecución ha fallado: [PATH_NOT_FOUND] Path does not exist: file:/home/bigdata/EnergIA/data/00_bronze/00_raw/archivo_fantasma.csv. SQLSTATE: 42K03

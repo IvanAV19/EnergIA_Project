@@ -1,0 +1,10 @@
+2026-06-03 13:26:57,549 - INFO - Sistema de logs activado. Cualquier fallo de aquí en adelante volcará la memoria a disco.
+2026-06-03 13:26:58,047 - INFO - Shape: 7,636 filas x 33 columnas
+2026-06-03 13:26:58,285 - INFO - Duplicados en (country, year): 0
+2026-06-03 13:26:58,295 - INFO - Se han borrado 0 registros
+2026-06-03 13:26:58,368 - INFO - Columnas seleccionadas y renombradas:
+2026-06-03 13:26:58,414 - INFO - Verificacion de iso_code estandarizados (primeros 10):
+2026-06-03 13:26:58,835 - INFO - Registros tras filtrar agregados: 5,549
+2026-06-03 13:26:59,720 - INFO - === Nulos tras filtrado de agregados ===
+2026-06-03 13:27:00,186 - INFO - Conectando a la API del Banco Mundial...
+2026-06-03 13:27:00,409 - ERROR - [ERROR CRÍTICO CAPA SILVER] La ejecución ha fallado: APIError: JSON decoding error (https://api.worldbank.org/v2/en/sources/2/series/INDICADOR_FALSO_PARA_ROMPER_LA_API/country/all/time/YR2000;YR2001;YR2002;YR2003;YR2004;YR2005;YR2006;YR2007;YR2008;YR2009;YR2010;YR2011;YR2012;YR2013;YR2014;YR2015;YR2016;YR2017;YR2018;YR2019;YR2020;YR2021;YR2022;YR2023;YR2024;YR2025?per_page=1000&page=1&format=json)
