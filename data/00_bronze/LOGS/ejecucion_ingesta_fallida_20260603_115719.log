@@ -1,0 +1,3 @@
+2026-06-03 11:57:18,811 - INFO - === INICIANDO FASE DE INGESTA (KAGGLE) ===
+2026-06-03 11:57:18,814 - INFO - Credenciales detectadas en el entorno local de forma segura.
+2026-06-03 11:57:19,327 - ERROR - [ERROR CRÍTICO CONTROLADO CAPA BRONZE] Hubo un problema con la ingesta de Kaggle: name 'exit' is not defined
