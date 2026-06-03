@@ -1,0 +1,2 @@
+2026-06-03 13:55:04,516 - INFO - Sistema de logs activado. Cualquier fallo de aquí en adelante volcará la memoria a disco.
+2026-06-03 13:55:04,696 - ERROR - [ERROR CRÍTICO CAPA SILVER] La ejecución ha fallado: 'SparkContext' object has no attribute 'setLogLevel_invento'
