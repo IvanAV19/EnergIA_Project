@@ -1,0 +1,3 @@
+2026-06-03 14:42:00,417 - INFO - Sistema de logs de Machine Learning activado.
+2026-06-03 14:42:06,003 - INFO - Setup completado.
+2026-06-03 14:42:06,015 - ERROR - [ERROR CRÍTICO] La ejecución ha fallado: No se encontraron CSVs en ../../data/02_gold/data_gold_cur

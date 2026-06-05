@@ -1,0 +1,37 @@
+2026-06-03 14:45:45,484 - INFO - Sistema de logs de Machine Learning activado.
+2026-06-03 14:45:45,504 - INFO - Setup completado.
+2026-06-03 14:45:45,534 - INFO - Cargado: part-00000-436de38e-afb8-4107-b723-f0f111251bf5-c000.csv
+2026-06-03 14:45:45,536 - INFO - Shape: (4997, 15)
+2026-06-03 14:45:45,537 - INFO - Columnas: ['iso_code', 'year', 'country', 'population', 'electricity_demand', 'renewables_share_electricity', 'fossil_share_electricity', 'solar_share_electricity', 'wind_share_electricity', 'hydro_share_electricity', 'solar_electricity', 'wind_electricity', 'hydro_electricity', 'other_renewable_electricity', 'gdp']
+2026-06-03 14:45:45,544 - INFO - 
+Nulos restantes:
+Series([], dtype: int64)
+2026-06-03 14:45:45,545 - INFO - 
+Primeras filas:
+2026-06-03 14:45:45,582 - INFO - Filas tras shift y dropna: 4,403
+2026-06-03 14:45:45,585 - INFO - Features: ['year', 'population', 'gdp', 'electricity_demand', 'demand_delta_t', 'demand_delta_t_minus_1', 'renewables_share_electricity', 'fossil_share_electricity']
+2026-06-03 14:45:45,586 - INFO - Filas perdidas (últimos años + nulos por lags): 594
+2026-06-03 14:45:45,587 - INFO - 
+Estadísticas del target (electricity_demand t+1):
+2026-06-03 14:45:45,594 - INFO - count     4403.00
+mean       123.56
+std        566.54
+min          0.00
+25%          1.48
+50%         10.59
+75%         55.69
+max      10563.90
+Name: target_t1, dtype: float64
+2026-06-03 14:45:45,625 - INFO - Train: 3,141 filas, 198 países
+2026-06-03 14:45:45,627 - INFO - Val:   792 filas, 198 países
+2026-06-03 14:45:45,629 - INFO - Test:  470 filas, 198 países
+2026-06-03 14:45:45,630 - INFO - 
+Países compartidos train/val: 198
+2026-06-03 14:45:45,631 - INFO - Países compartidos train/test: 198
+2026-06-03 14:45:45,632 - INFO - Países compartidos val/test:   198
+2026-06-03 14:45:45,651 - INFO - Preprocesamiento completado.
+2026-06-03 14:45:45,653 - INFO - Features con log1p: ['population', 'gdp', 'electricity_demand', 'solar_electricity', 'wind_electricity', 'hydro_electricity', 'other_renewable_electricity']
+2026-06-03 14:45:45,655 - INFO - X_train_share shape: (3141, 9)
+2026-06-03 14:45:45,657 - INFO - Target range: [0.0, 7150.9]
+2026-06-03 14:45:45,687 - INFO - Modelos definidos (con early stopping patience=10).
+2026-06-03 14:45:45,709 - ERROR - [ERROR CRÍTICO] La ejecución ha fallado: The 'max_depth' parameter of RandomForestRegressor must be an int in the range [1, inf) or None. Got 'arbolr' instead.
