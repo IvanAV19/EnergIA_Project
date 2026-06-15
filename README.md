@@ -106,7 +106,7 @@ pip install -e ".[dev]"
 
 4. **Verifica la instalación:**
 ```bash
-python -c "import torch, pandas, pyspark; print('✅ Dependencias OK')"
+python -c "import torch, pandas, pyspark; print('Dependencias OK')"
 ```
 
 ---
